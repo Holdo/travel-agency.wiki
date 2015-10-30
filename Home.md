@@ -10,4 +10,4 @@ The Travel Agency project serves as a system for online holidays booking. Custom
 
 ## Class Diagram
 
-![Class Diagram](http://i.imgur.com/T8oPoG2.png)
+![Class Diagram](http://i.imgur.com/A2DXexn.png)
